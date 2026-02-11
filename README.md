@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am experienced with HTML, Python, C++, and in progress of learning Java. I suspect Java will become my specialty.
+
 <!--
 **AlexAllies369/AlexAllies369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
